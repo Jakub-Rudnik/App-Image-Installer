@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="shell" x1="64" y1="48" x2="448" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7868FF"/><stop offset="1" stop-color="#3B2BBE"/>
+    </linearGradient>
+    <linearGradient id="face" x1="152" y1="144" x2="360" y2="368" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDD9FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#shell)"/>
+  <path d="M256 102 390 178v156L256 410 122 334V178l134-76Z" fill="none" stroke="#AFA6FF" stroke-width="20"/>
+  <path d="m256 146 94 54v112l-94 54-94-54V200l94-54Z" fill="url(#face)"/>
+  <path d="M256 146v220M162 200l94 56 94-56" fill="none" stroke="#6656E8" stroke-width="16" stroke-linejoin="round"/>
+</svg>

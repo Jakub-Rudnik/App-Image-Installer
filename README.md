@@ -1,41 +1,31 @@
-# T3 Code AppImage installer
+# AppImage Installer
 
-A small per-user installer for the T3 Code Linux AppImage. It copies the
-AppImage to a stable location, installs an icon, and adds T3 Code to the
-desktop application menu. It does not need `sudo`.
+A small, universal AppImage installer for Linux. It copies each AppImage to a
+stable location and adds it to the current user's application menu. It does not
+need `sudo`.
 
 ## Graphical installer
-
-Run:
 
 ```bash
 ./install-gui.sh
 ```
 
-Choose the T3 Code AppImage, then keep the official icon or select your own
-PNG. The interface uses Zenity.
+Choose an AppImage, give the application a readable name, then use the built-in
+icon or select a PNG or SVG. The interface uses Zenity.
 
 ## Terminal installer
 
 ```bash
-./install.sh --appimage ~/Downloads/T3-Code-x86_64.AppImage
-./install.sh --appimage ~/Downloads/T3-Code-x86_64.AppImage --icon ~/Pictures/t3.png
+./install.sh --appimage ~/Downloads/MyApp.AppImage
+./install.sh --appimage ~/Downloads/MyApp.AppImage --name "My App" --icon ~/Pictures/my-app.svg
 ```
 
-Running the installer again replaces the installed AppImage, which makes an
-update use the same workflow.
-
-To remove the installed files:
+Installing the same application name again updates its installed AppImage.
 
 ```bash
-./install.sh --uninstall
+./install.sh --list
+./install.sh --uninstall my-app
 ```
 
-The installer writes only to these user directories:
-
-```text
-~/.local/opt/t3-code
-~/.local/bin
-~/.local/share/applications
-~/.local/share/icons
-```
+Installed files live under `~/.local/opt/app-images`, `~/.local/bin`, and the
+standard per-user application and icon directories under `~/.local/share`.
